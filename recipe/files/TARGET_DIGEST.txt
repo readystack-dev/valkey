@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:c0ed093167c7835f8f3d797fa7b6eb7ae6f45c41282b8c5cc314201f17204c9b
-config_digest=sha256:c419e35780b6d28dfe9ef14fd0a773d2aec8cc8d31a9f5772d0a4d5b6c8fc2e7
-tag=readystack/valkey:9.2.1-CE-ubuntu24.04-r1
+image_manifest_digest=sha256:4067c32afc3a434adb7f66fd7b237c4ea5bb73b13057887a4fa4318ff93013c1
+config_digest=sha256:c12b19657b9f1eea9e097395de6049c1dc170c8166f2d756dc1af0d7a67eee5b
+tag=readystack/valkey:9.2.1-CE-ubuntu24.04-r2
 probe_port=6379
 probe_path=PING
 probe_timeout=180

@@ -24,22 +24,22 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1282,
+  "chain_id": 1355,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -102,9 +102,9 @@
     "install_prefix": "/opt/valkey",
     "ref": "9.2.1",
     "repo": "https://github.com/valkey-io/valkey",
-    "source_date_epoch": 1795692143,
+    "source_date_epoch": 1796194324,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 9.2.1-CE-ubuntu24.04-r1 was cut (2026-11-26T11:22:23Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit d1a551720f5f, dated 2026-11-26T05:58:21Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 9.2.1-CE-ubuntu24.04-r2 was cut (2026-12-02T06:52:04Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit d1a551720f5f, dated 2026-11-26T05:58:21Z (source.commit_epoch).",
     "vendored_deps": true
   },
   "version": "9.2.1"

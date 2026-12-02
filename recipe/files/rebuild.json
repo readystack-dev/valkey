@@ -6,9 +6,9 @@
       "ref": "golang:1.27.3-bookworm@sha256:972b4110ba0f47539a975c31e52c64765e1ff19f2d74469ae4a595c6676e80a5"
     },
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795692143,
-    "tree_hash": "sha256:519bbd1bbc3a02f48d02d03d8e93530a7d6f325dc35c1c8a4d8c9a17a772a26d"
+    "source_date_epoch": 1796194324,
+    "tree_hash": "sha256:9c600de5d23717c6e61ffe934bddbbe847291af77ea6c38d724ab7146426f86a"
   },
   "probe": {
     "exec": "if [ -n \"$VALKEY_PASSWORD\" ]; then export VALKEYCLI_AUTH=\"$VALKEY_PASSWORD\"; fi; case \"$(valkey-cli -h 127.0.0.1 -p 6379 ping)\" in PONG) ;; *) exit 1 ;; esac",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:c419e35780b6d28dfe9ef14fd0a773d2aec8cc8d31a9f5772d0a4d5b6c8fc2e7",
-    "image_manifest_digest": "sha256:c0ed093167c7835f8f3d797fa7b6eb7ae6f45c41282b8c5cc314201f17204c9b",
-    "name": "docker.io/readystack/valkey:9.2.1-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:c12b19657b9f1eea9e097395de6049c1dc170c8166f2d756dc1af0d7a67eee5b",
+    "image_manifest_digest": "sha256:4067c32afc3a434adb7f66fd7b237c4ea5bb73b13057887a4fa4318ff93013c1",
+    "name": "docker.io/readystack/valkey:9.2.1-CE-ubuntu24.04-r2"
   }
 }
