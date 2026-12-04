@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796194324,
-    "tree_hash": "sha256:9c600de5d23717c6e61ffe934bddbbe847291af77ea6c38d724ab7146426f86a"
+    "source_date_epoch": 1796332976,
+    "tree_hash": "sha256:6dbdda7663e43272d9f9b1d9cbdf4c3259e1dd648088629154cb8a5a71aecb3d"
   },
   "probe": {
     "exec": "if [ -n \"$VALKEY_PASSWORD\" ]; then export VALKEYCLI_AUTH=\"$VALKEY_PASSWORD\"; fi; case \"$(valkey-cli -h 127.0.0.1 -p 6379 ping)\" in PONG) ;; *) exit 1 ;; esac",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:c12b19657b9f1eea9e097395de6049c1dc170c8166f2d756dc1af0d7a67eee5b",
-    "image_manifest_digest": "sha256:4067c32afc3a434adb7f66fd7b237c4ea5bb73b13057887a4fa4318ff93013c1",
-    "name": "docker.io/readystack/valkey:9.2.1-CE-ubuntu24.04-r2"
+    "config_digest": "sha256:ec7b3585a51c51360d72621ebe830284809d2c402acce77634a7811909406e0e",
+    "image_manifest_digest": "sha256:dbc37ec585fd372dbc72072aa8b857d8aa57f94e9d253e593d03ee269568a105",
+    "name": "docker.io/readystack/valkey:9.2.1-CE-ubuntu24.04-r3"
   }
 }
