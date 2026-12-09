@@ -6,9 +6,9 @@
       "reason": "UBUNTU-CVE-2026-103111, UBUNTU-CVE-2026-86145, UBUNTU-CVE-2026-89157, UBUNTU-CVE-2026-89161: libpcre2-8-0 10.42-4ubuntu2.1 -> 10.42-4ubuntu2.2"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "libc6",
-      "reason": "UBUNTU-CVE-2026-84243: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "UBUNTU-CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     },
     {
       "min_version": "3.0.13-0ubuntu3.18",
@@ -34,7 +34,7 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1439,
+  "chain_id": 1536,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -112,9 +112,9 @@
     "install_prefix": "/opt/valkey",
     "ref": "9.2.1",
     "repo": "https://github.com/valkey-io/valkey",
-    "source_date_epoch": 1796332976,
+    "source_date_epoch": 1796793852,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 9.2.1-CE-ubuntu24.04-r3 was cut (2026-12-03T21:22:56Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit d1a551720f5f, dated 2026-11-26T05:58:21Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 9.2.1-CE-ubuntu24.04-r4 was cut (2026-12-09T05:24:12Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit d1a551720f5f, dated 2026-11-26T05:58:21Z (source.commit_epoch).",
     "vendored_deps": true
   },
   "version": "9.2.1"

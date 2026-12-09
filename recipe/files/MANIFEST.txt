@@ -2192,8 +2192,10 @@ vendored/build-debs/gcc_4%3a13.2.0-7ubuntu1_amd64.deb
 vendored/build-debs/libasan8_14.2.0-4ubuntu2~24.04.1_amd64.deb
 vendored/build-debs/libatomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb
 vendored/build-debs/libbinutils_2.42-4ubuntu2.11_amd64.deb
-vendored/build-debs/libc-dev-bin_2.39-0ubuntu8.12_amd64.deb
-vendored/build-debs/libc6-dev_2.39-0ubuntu8.12_amd64.deb
+vendored/build-debs/libc-bin_2.39-0ubuntu8.13_amd64.deb
+vendored/build-debs/libc-dev-bin_2.39-0ubuntu8.13_amd64.deb
+vendored/build-debs/libc6-dev_2.39-0ubuntu8.13_amd64.deb
+vendored/build-debs/libc6_2.39-0ubuntu8.13_amd64.deb
 vendored/build-debs/libcc1-0_14.2.0-4ubuntu2~24.04.1_amd64.deb
 vendored/build-debs/libcrypt-dev_1%3a4.4.36-4build1_amd64.deb
 vendored/build-debs/libctf-nobfd0_2.42-4ubuntu2.11_amd64.deb
@@ -2220,7 +2222,7 @@ vendored/build-debs/libssl3t64_3.0.13-0ubuntu3.18_amd64.deb
 vendored/build-debs/libstdc++-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb
 vendored/build-debs/libtsan2_14.2.0-4ubuntu2~24.04.1_amd64.deb
 vendored/build-debs/libubsan1_14.2.0-4ubuntu2~24.04.1_amd64.deb
-vendored/build-debs/linux-libc-dev_6.8.0-151.151_amd64.deb
+vendored/build-debs/linux-libc-dev_6.8.0-155.155_amd64.deb
 vendored/build-debs/lto-disabled-list_47_all.deb
 vendored/build-debs/make_4.3-4.1build2_amd64.deb
 vendored/build-debs/openssl_3.0.13-0ubuntu3.18_amd64.deb
@@ -2242,7 +2244,7 @@ vendored/chisel/debs/grep_3.11-4build1.deb
 vendored/chisel/debs/hostname_3.23+nmu2ubuntu2.deb
 vendored/chisel/debs/libacl1_2.3.2-1build1.1.deb
 vendored/chisel/debs/libattr1_1:2.5.2-1ubuntu0.1.deb
-vendored/chisel/debs/libc6_2.39-0ubuntu8.12.deb
+vendored/chisel/debs/libc6_2.39-0ubuntu8.13.deb
 vendored/chisel/debs/libgcc-s1_14.2.0-4ubuntu2~24.04.1.deb
 vendored/chisel/debs/libpcre2-8-0_10.42-4ubuntu2.2.deb
 vendored/chisel/debs/libselinux1_3.5-2ubuntu2.1.deb
