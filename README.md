@@ -2,15 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fvalkey-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/valkey) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/valkey)](https://hub.docker.com/r/readystack/valkey)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fvalkey-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/valkey) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/valkey)](https://hub.docker.com/r/readystack/valkey) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/valkey) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # Valkey: ReadyStack build kit
 
 The offline build kit for the Docker image `readystack/valkey:9.2.1-CE-ubuntu24.04-r5`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
 - Release: [9.2.1-CE-ubuntu24.04-r5](https://github.com/readystack-dev/valkey/releases/tag/9.2.1-CE-ubuntu24.04-r5)
-- Image: [`docker.io/readystack/valkey:9.2.1-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/valkey/tags), manifest digest `sha256:5d97dd5c5104c8d0ef8e1271938025c34d6679f141dc3410afae7b6171b7c70a`
+- Image: [`docker.io/readystack/valkey:9.2.1-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/valkey/tags), manifest digest `sha256:147178315f83533f192a0a7e5d8dc4daf22bb89c9818b96857c563981b1ec554`
 - Product page: https://readystack.dev/products/valkey
+- Source and build recipe: https://readystack.dev/products/valkey/recipe
+- Build trail: https://readystack.dev/products/valkey/trail/9.2.1-CE-ubuntu24.04-r5
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=valkey
 
 ## The image
@@ -26,6 +28,18 @@ Valkey is an open-source key-value datastore and data structure server, used for
 A typical use: A web application computes the same expensive results again and again. It stores each result in Valkey under a key with a timeout; later requests read the stored value instead of recomputing it, and Valkey deletes the entries when their timeout expires.
 
 From the upstream project's own description: https://github.com/valkey-io/valkey, https://valkey.io/, https://valkey.io/commands/expire/.
+
+## This release
+
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-12 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - Docker Scout counts 16 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
+- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
+- Runs as a non-root user (`valkey`).
+- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
+- Rebuilt from this kit with network egress blocked on 2026-12-12; the rebuilt image digest is the published one.
+- Base: Ubuntu 24.04.
+
+The current grade, measured again every day, is on https://readystack.dev/products/valkey.
 
 Valkey is distributed under its upstream licence (BSD-3-Clause); the kit contains upstream's source under that licence, and each vendored component under its own.
 
