@@ -1,4 +1,4 @@
-# Provenance — Valkey (`9.2.1-CE-ubuntu24.04-r4`)
+# Provenance — Valkey (`9.2.1-CE-ubuntu24.04-r5`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,24 +13,24 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-c`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796793852` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1797053120` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/valkey:9.2.1-CE-ubuntu24.04-r4` — index digest `sha256:723b8f8f999ab4e7eb15a0aa671bd56e10f6ea2353750d95e92b37b9c732233b` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:6917c6618fa2be18e3d24e573d64a873c73dcce3e33bd2adcdc9349bcaaccc4d` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/valkey:9.2.1-CE-ubuntu24.04-r5` — index digest `sha256:5d97dd5c5104c8d0ef8e1271938025c34d6679f141dc3410afae7b6171b7c70a` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:147178315f83533f192a0a7e5d8dc4daf22bb89c9818b96857c563981b1ec554` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/valkey:9.2.1-CE-ubuntu24.04-r4`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/valkey:9.2.1-CE-ubuntu24.04-r5`
 
 ## Pinned inputs, and why
 
-- 24 pinned inputs, each with where it came from, why this one, how it was checked and when it was decided: `docs/PINS.md` [`docs/provenance/PINS.json`] (upstream source 2, base and build images 3, image digests 2, dependency versions readystack sets 4, pins in the kit's dockerfiles 5, readystack's build engine 6, dependencies upstream chose 2).
+- 26 pinned inputs, each with where it came from, why this one, how it was checked and when it was decided: `docs/PINS.md` [`docs/provenance/PINS.json`] (upstream source 2, base and build images 3, image digests 2, dependency versions readystack sets 6, pins in the kit's dockerfiles 5, readystack's build engine 6, dependencies upstream chose 2).
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-valkey-9.2.1-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-valkey-9.2.1-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/valkey/trail/9.2.1-CE-ubuntu24.04-r4.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-valkey-9.2.1-CE-ubuntu24.04-r5.trail.json`, published beside this archive and signed with the release key (`ReadyStack-valkey-9.2.1-CE-ubuntu24.04-r5.trail.json.sigstore`), and readable at https://readystack.dev/products/valkey/trail/9.2.1-CE-ubuntu24.04-r5.
 
